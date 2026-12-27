@@ -34,6 +34,6 @@
   "license": "MIT",
   "dependencies": {
     "@11ty/eleventy": "^1.0.1",
-    "sharp": "^0.30.7"
+    "sharp": "^0.35.5"
   }
 }
